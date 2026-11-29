@@ -3,8 +3,8 @@ layout: post
 title: "AI 팀원 첫 출근 60 거래처 연락처 정리 담당"
 subtitle: "거래처 연락처 AI로 정리하는 법: 명함 메모와 메일 서명, 메신저 프로필 문구를 넘기면 회사·이름·직함·연락처 표와 중복 표시가 나와요"
 tags: [AI팀원, 업무지시서, 거래처연락처]
-status: ready
 description: "거래처 연락처 AI로 정리하는 법. 명함 사진 메모, 메일 서명, 메신저 프로필 문구 몇 개로 회사·이름·직함·연락처·마지막 연락일 표와 같은 사람이 두 번 들어간 줄 표시, 빠진 칸 목록을 받고, 어디에 저장할지는 사람이 정하는 업무 지시서예요."
+date: 2026-11-29 23:26:44 +0900
 ---
 
 ![AI 팀원이 거래처 연락처 정리 담당 일을 하는 모습]({{ '/assets/img/ai-teammate-first-day-60-contact-organizer/hero.jpg' | relative_url }})<!-- img:hero -->
