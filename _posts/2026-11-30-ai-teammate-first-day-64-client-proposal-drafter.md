@@ -4,7 +4,7 @@ title: "AI 팀원 첫 출근 64 제안서 초안 담당"
 subtitle: "제안서 AI로 쓰는 법: 고객 요청과 지난번 제안서를 넘기면 이번 고객에 맞춘 목차와 장별 초안, 그대로 두면 안 되는 부분 표시가 나와요"
 tags: [AI팀원, 업무지시서, 제안서]
 description: "제안서 AI로 쓰는 법. 고객 요청과 지난번에 쓴 비슷한 제안서로 이번 고객에 맞춘 제안서 목차와 배경·목표·구성·일정·비용 요약 장별 초안, 지난 제안서에서 그대로 두면 안 되는 부분 표시를 받고, 최종 판단은 사람이 하는 업무 지시서예요."
-status: ready
+date: 2026-11-30 21:59:21 +0900
 ---
 
 ![AI 팀원이 제안서 초안 담당 일을 하는 모습]({{ '/assets/img/ai-teammate-first-day-64-client-proposal-drafter/hero.jpg' | relative_url }})<!-- img:hero -->
