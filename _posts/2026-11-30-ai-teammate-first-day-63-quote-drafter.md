@@ -4,7 +4,7 @@ title: "AI 팀원 첫 출근 63 견적서 초안 담당"
 subtitle: "견적서 AI로 만드는 법: 고객 요청 메시지와 우리 단가표를 넘기면 항목별 견적서 표 초안과 빠진 정보 질문 목록이 나와요"
 tags: [AI팀원, 업무지시서, 견적서]
 description: "견적서 AI로 만드는 법. 고객이 보낸 요청 메시지와 우리 단가표로 항목·수량·단가·합계·부가세가 든 견적서 표 초안과 요청에 빠진 정보 질문 목록을 받고, 금액 확정과 발송은 사람이 하는 업무 지시서예요."
-status: ready
+date: 2026-11-30 21:58:59 +0900
 ---
 
 ![AI 팀원이 견적서 초안 담당 일을 하는 모습]({{ '/assets/img/ai-teammate-first-day-63-quote-drafter/hero.jpg' | relative_url }})<!-- img:hero -->
