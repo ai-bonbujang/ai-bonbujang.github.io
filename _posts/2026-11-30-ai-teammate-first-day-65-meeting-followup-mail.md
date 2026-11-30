@@ -4,7 +4,7 @@ title: "AI 팀원 첫 출근 65 미팅 후속 메일 담당"
 subtitle: "미팅 후속 메일 AI로 쓰는 법: 거래처 미팅 직후 휘갈긴 메모를 넘기면 감사 메일 초안과 서로 약속한 일 목록, 다음 연락 날짜 제안이 나와요"
 tags: [AI팀원, 업무지시서, 미팅후속메일]
 description: "미팅 후속 메일 AI로 쓰는 법. 거래처 미팅 직후 적은 메모로 감사 메일 초안과 서로 약속한 일 목록(누가·언제까지), 다음 연락 날짜 제안을 받고, 보내는 건 사람이 하는 업무 지시서예요."
-status: ready
+date: 2026-11-30 21:59:41 +0900
 ---
 
 ![AI 팀원이 미팅 후속 메일 담당 일을 하는 모습]({{ '/assets/img/ai-teammate-first-day-65-meeting-followup-mail/hero.jpg' | relative_url }})<!-- img:hero -->
