@@ -3,8 +3,8 @@ layout: post
 title: "AI 팀원 첫 출근 68 아침 업무 브리핑 담당"
 subtitle: "아침 업무 브리핑 AI로 하는 법: 오늘 일정과 밤새 온 메일 제목, 어제 미룬 할 일을 넘기면 오늘 할 일 3개와 회의 준비물, 급한 답장 순서가 한 장으로 나와요"
 tags: [AI팀원, 업무지시서, 아침브리핑]
-status: ready
 description: "아침 업무 브리핑 AI로 하는 법. 출근 직후 오늘 일정, 밤새 온 메일 제목, 어제 미뤄 둔 할 일 목록으로 오늘 꼭 할 일 3개, 회의 전 준비물, 답장 급한 메일 순서를 한 장으로 정리한 브리핑을 받고, 우선순위 최종 판단은 사람이 하는 업무 지시서예요."
+date: 2026-12-05 21:24:17 +0900
 ---
 
 ![AI 팀원이 아침 업무 브리핑 담당 일을 하는 모습]({{ '/assets/img/ai-teammate-first-day-68-morning-briefing/hero.jpg' | relative_url }})<!-- img:hero -->
