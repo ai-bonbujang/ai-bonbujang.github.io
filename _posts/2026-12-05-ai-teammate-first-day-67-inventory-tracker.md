@@ -3,8 +3,8 @@ layout: post
 title: "AI 팀원 첫 출근 67 비품·재고 현황표 담당"
 subtitle: "재고 현황표 AI로 만드는 법: 재고 메모와 사진 속 수량, 지난달 현황표를 넘기면 품목별 수량·증감·발주 제안 목록이 든 현황표가 나와요"
 tags: [AI팀원, 업무지시서, 재고현황표]
-status: ready
 description: "재고 현황표 AI로 만드는 법. 창고나 사무용품 재고를 적어 둔 메모, 사진 속 수량, 지난달 현황표로 품목별 현재 수량과 지난달 대비 증감, 부족 품목 발주 제안 목록이 있는 현황표를 받고, 발주 결정은 사람이 하는 업무 지시서예요."
+date: 2026-12-05 21:23:54 +0900
 ---
 
 ![AI 팀원이 비품·재고 현황표 담당 일을 하는 모습]({{ '/assets/img/ai-teammate-first-day-67-inventory-tracker/hero.jpg' | relative_url }})<!-- img:hero -->
